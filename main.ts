@@ -12,7 +12,7 @@ import { solve } from './solver.mjs';
 
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const NODES_PER_CUBE = 20_000_000;
+const NODES_PER_CUBE = 50_000_000;
 const RETRY_NODES_PER_CUBE = 50_000_000;
 const MAX_LENGTH = 22;
 
